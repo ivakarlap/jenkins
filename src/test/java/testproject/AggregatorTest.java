@@ -32,6 +32,7 @@ public class AggregatorTest {
 	Aggregator agr = new Aggregator();
 	double val = 67;
 	agr.addValue(val);
-	assertThat(agr.reset()).isZero();
+	agr.reset();
+	assertThat(agr).isZero();
     }
 }
