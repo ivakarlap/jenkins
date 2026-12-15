@@ -33,6 +33,6 @@ public class AggregatorTest {
 	double val = 67;
 	agr.addValue(val);
 	agr.reset();
-	assertThat(agr).isZero();
+	assertThat(agr.isZero());
     }
 }
